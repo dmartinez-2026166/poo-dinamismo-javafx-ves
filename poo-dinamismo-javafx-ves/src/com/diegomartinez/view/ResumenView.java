@@ -2,13 +2,13 @@
  * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
  * Click nbfs://nbhost/SystemFileSystem/Templates/Classes/Class.java to edit this template
  */
-package com.kennethvelasquez.view;
+package com.diegomartinez.view;
 
 import javafx.scene.layout.Pane;
 import javafx.scene.layout.VBox;
 import javafx.scene.control.TableView;
 import javafx.scene.control.TableColumn;
-import com.kennethvelasquez.model.Persona;
+import com.diegomartinez.model.Persona;
 
 public class ResumenView {
     private static ResumenView instanciaResumenView;

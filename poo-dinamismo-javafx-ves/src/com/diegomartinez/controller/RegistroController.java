@@ -2,14 +2,14 @@
  * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
  * Click nbfs://nbhost/SystemFileSystem/Templates/Classes/Class.java to edit this template
  */
-package com.kennethvelasquez.controller;
+package com.diegomartinez.controller;
 
-import com.kennethvelasquez.view.RegistroView;
+import com.diegomartinez.view.RegistroView;
 import java.util.ArrayList;
-import com.kennethvelasquez.model.Persona;
-import com.kennethvelasquez.model.Estudiante;
-import com.kennethvelasquez.model.Maestro;
-import com.kennethvelasquez.view.ResumenView;
+import com.diegomartinez.model.Persona;
+import com.diegomartinez.model.Estudiante;
+import com.diegomartinez.model.Maestro;
+import com.diegomartinez.view.ResumenView;
 import javafx.collections.FXCollections;
 import javax.swing.JOptionPane;
 

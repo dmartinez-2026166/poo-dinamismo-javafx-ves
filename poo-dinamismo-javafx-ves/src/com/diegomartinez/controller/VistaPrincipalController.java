@@ -1,9 +1,9 @@
 
-package com.kennethvelasquez.controller;
+package com.diegomartinez.controller;
 
-import com.kennethvelasquez.view.RegistroView;
-import com.kennethvelasquez.view.ResumenView;
-import com.kennethvelasquez.view.VistaPrincipalView;
+import com.diegomartinez.view.RegistroView;
+import com.diegomartinez.view.ResumenView;
+import com.diegomartinez.view.VistaPrincipalView;
 
 public class VistaPrincipalController {
     private final VistaPrincipalView vistaPrincipalView;

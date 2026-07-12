@@ -2,13 +2,13 @@
  * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
  * Click nbfs://nbhost/SystemFileSystem/Templates/Classes/Class.java to edit this template
  */
-package com.kennethvelasquez.controller;
+package com.diegomartinez.controller;
 
 import javafx.stage.Stage;
 import javafx.scene.layout.Pane;
 import javafx.scene.Scene;
 import javax.swing.JOptionPane;
-import com.kennethvelasquez.view.VistaPrincipalView;
+import com.diegomartinez.view.VistaPrincipalView;
 
 public class SceneManagerController {
     //DECLARAR ATRIBUTOS

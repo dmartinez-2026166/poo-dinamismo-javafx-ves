@@ -2,12 +2,12 @@
  * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
  * Click nbfs://nbhost/SystemFileSystem/Templates/Classes/Class.java to edit this template
  */
-package com.kennethvelasquez.view;
+package com.diegomartinez.view;
 
 import javafx.scene.layout.Pane;
 import javafx.scene.control.ComboBox;
 import javafx.scene.layout.VBox;
-import com.kennethvelasquez.model.Persona;
+import com.diegomartinez.model.Persona;
 import javafx.scene.control.Button;
 import javafx.scene.control.CheckBox;
 import javafx.scene.control.Label;
